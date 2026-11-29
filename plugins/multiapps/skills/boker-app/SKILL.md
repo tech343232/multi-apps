@@ -27,5 +27,5 @@ La **oferta** es el conjunto de PDFs que recibe su cliente: es el producto final
 5. Sigue el avance con `multiapps_estado` (con el `clon_id`) y cuéntale cada paso en una línea. Al terminar, comparte el
    enlace de cada PDF y el ZIP con todos.
 
-BOKER es una app de la computadora del usuario: si `multiapps_apps` dice que falta instalarla, explícale cómo con el mensaje
-que trae. Nunca nombres motores ni herramientas internas.
+BOKER viene dentro de Multi-apps: el usuario no instala ni abre nada, Multi-apps lo enciende solo. Si `multiapps_apps` dice
+que falta, explícale lo que dice el mensaje (dejar la carpeta de Multi-apps en Documentos). Nunca nombres herramientas internas.
