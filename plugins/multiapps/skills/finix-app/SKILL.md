@@ -9,11 +9,13 @@ description: FINIX de SPACE BLACK® — clonar la conversación de venta de un W
 
 El usuario suele ser **novato**: habla simple y nunca le pidas nada técnico.
 
-1. Pídele el **enlace de WhatsApp** del anunciante (wa.me/…) si no lo pegó. Si solo tiene el anuncio, primero usa
-   **/druky-app** para revelar el número.
-2. Antes de empezar, avísale en una línea: necesita **Google Chrome abierto con WhatsApp Web** (con su WhatsApp vinculado).
-   FINIX abre el chat, manda **un saludo** solo si el chat está vacío y espera a que el flujo termine de llegar
-   (puede tardar unos minutos). Mientras tanto puede responder él mismo las preguntas del bot en WhatsApp Web.
+1. Pídele el **enlace del anuncio** (Biblioteca de Anuncios de Facebook) si no lo pegó; es lo mejor, porque muchos bots
+   solo disparan el flujo cuando el mensaje llega desde el anuncio. Con el anuncio, DRUKY trae el **post**, toca su botón
+   de WhatsApp y FINIX entra por ahí. También sirve el enlace de WhatsApp (wa.me/…).
+2. Antes de empezar, avísale en una línea: necesita **Google Chrome abierto con WhatsApp Web** (con su WhatsApp vinculado)
+   y **Facebook con la sesión iniciada**. FINIX envía **el mensaje que trae el botón del anuncio** (solo si el chat está
+   vacío) y espera a que el flujo termine de llegar (puede tardar unos minutos). Mientras tanto puede responder él mismo
+   las preguntas del bot en WhatsApp Web.
 3. Llama `finix_clonar` con el enlace.
 4. Sigue el avance con `multiapps_estado` (con el `clon_id`) y cuéntale cada paso en una línea.
 5. Al terminar, comparte los dos enlaces que trae: **ver el flujo** ordenado en 4 etapas (Bienvenida, Entrega, Pago,

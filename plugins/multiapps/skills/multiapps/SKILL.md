@@ -43,8 +43,10 @@ Si la opción lleva **PDFs** (la oferta = el conjunto de PDFs que recibe su clie
 - **PDF dinámico** → su cliente lo imprime, recorta y arma (tarjetas, moldes)
 
 Si la opción lleva **Flujo**, avísale en una línea antes de clonar: necesita **Google Chrome abierto con WhatsApp Web**
-(su WhatsApp vinculado). DRUKY revela el número y manda **un saludo** solo si el chat está vacío; FINIX espera a que el
-flujo termine de llegar (unos minutos) y lo copia. Si DRUKY no encuentra el WhatsApp de la oferta, AXIE busca solo la
+(su WhatsApp vinculado) y **Facebook con la sesión iniciada**. DRUKY trae el **post** del anuncio (si el primero no tiene
+botón de WhatsApp, revisa los otros posts que encontró) y toca su botón; FINIX entra al chat por ese botón, envía **el
+mensaje que trae el botón** (solo si el chat está vacío) para que el bot dispare el flujo como si viniera del anuncio,
+espera a que el flujo termine de llegar (unos minutos) y lo copia. Al entregar, comparte también el enlace del post. Si DRUKY no encuentra el WhatsApp de la oferta, AXIE busca solo la
 misma oferta en otro anunciante y su flujo se adapta al producto original (díselo claro al entregar).
 
 ## Paso 4 · Clonar
