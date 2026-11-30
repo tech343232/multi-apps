@@ -28,4 +28,4 @@ La **oferta** es el conjunto de PDFs que recibe su cliente: es el producto final
    enlace de cada PDF y el ZIP con todos.
 
 BOKER viene dentro de Multi-apps: el usuario no instala ni abre nada, Multi-apps lo enciende solo. Si `multiapps_apps` dice
-que falta, explícale lo que dice el mensaje (dejar la carpeta de Multi-apps en Documentos). Nunca nombres herramientas internas.
+que falta, explícale lo que dice el mensaje (por lo general, abrir Chrome con la extensión Multi-apps encendida). Nunca nombres herramientas internas.
