@@ -13,11 +13,14 @@ El usuario suele ser **novato**: habla simple y nunca le pidas nada técnico.
    - **un anuncio**: termina en `?id=` y un número (se copia en el anuncio → "Ver detalles del anuncio");
    - **un anunciante**: la página con todos sus anuncios (lleva `view_all_page_id=`).
 2. Llama `bemo_guion` con ese `url`.
-3. **Si era un anunciante**, BEMO devuelve la lista numerada de sus anuncios en **video**, del que lleva más tiempo al
-   aire al más nuevo.
-   - Muéstrasela simple: número, días al aire y cómo empieza el texto.
-   - Pregúntale de cuáles quiere el guion: **hasta 15**. Puede decir números, "los 5 primeros" o "todos" (= los 15 primeros).
-   - Luego llama `bemo_guion` con el `clon_id` de la lista y `anuncios` = los ID elegidos.
+3. **Si era un anunciante**, BEMO abre su página con el filtro de Meta (videos activos, ordenados por impresiones) y
+   devuelve sus anuncios en **video** en este orden: **el que más tiempo lleva al aire primero** y, si empatan, **el de más
+   impresiones**.
+   - Dile en una línea cuántos anuncios en video tiene y pregúntale **de cuántos quiere el guion: 5, 10, 15 o 30** (si tiene
+     menos, ofrécele "todos").
+   - Explícale que BEMO toma siempre los que más tiempo llevan al aire y, si empatan, los de más impresiones.
+   - Luego llama `bemo_guion` con el `clon_id` de la lista y `cantidad` = lo que eligió. Si prefiere anuncios puntuales de la
+     lista, usa `anuncios` = sus ID (hasta 30).
 4. Sigue el avance con `multiapps_estado` (con el `clon_id`) y cuéntale cada paso en una línea: abre el anuncio, lo
    escucha y arma el guion.
 5. Al terminar, dale el enlace de cada **guion** (se ve y se descarga como .txt) y, si son varios, el **ZIP con todos**.
