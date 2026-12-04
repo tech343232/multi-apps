@@ -13,6 +13,12 @@ Llama `axie_estado`.
 - Extensión no conectada → pídele abrir Google Chrome con AXIE activada y esperar unos segundos.
 - Licencia inactiva → pídele activarla con el mismo correo y licencia de ASTA → Mis apps.
 
+## Cuando quiera ver ofertas de una búsqueda anterior
+Si pide ver o clonar ofertas que ya buscó ("mis búsquedas", "las ofertas de antes", un archivo "Ofertas Ocultas…"), no
+busques de nuevo: llama `axie_guardadas` con `accion: "listar"` (trae las de su carpeta y las "sueltas" de Descargas o el
+Escritorio), deja que elija una y llama `axie_guardadas` con `accion: "enlace"` (`id` o `ruta`). Dale el **enlace**: lo abre
+en el Chrome donde está Multi-apps y ve sus ofertas en la Central, listas para Clonar (sirve 30 minutos).
+
 ## Cuando pida buscar ofertas
 1. **País** (primera pregunta, siempre): pregunta en qué país buscar, sugiriendo **Brasil**. Espera su respuesta.
    AXIE trabaja con **Brasil y Latinoamérica** (México, Colombia, Argentina, Perú, Chile y demás países latinos).

@@ -23,6 +23,14 @@ Llama `multiapps_apps`. Si falta algo (extensión de Chrome, Claude o ChatGPT), 
 trae, en palabras simples. Si las herramientas de AXIE no están disponibles, dile que necesita AXIE instalada en Claude para
 buscar ofertas.
 
+## Paso 0 · ¿Ya tiene búsquedas de antes?
+Llama `axie_guardadas` con `accion: "listar"`: trae las de su carpeta y las "sueltas" (archivos en Descargas o en el
+Escritorio). Si hay alguna, muéstrale cuáles (nombre, cuántas ofertas y cuántas por WhatsApp) y pregúntale si quiere usar
+una de esas o hacer una búsqueda nueva. Si elige una, llama `axie_guardadas` con `accion: "enlace"` (el `id` si está en la
+carpeta, o la `ruta` si es suelta) y dale el **enlace** que devuelve: lo abre en el Chrome donde está Multi-apps, ve sus
+ofertas y toca **Clonar** en la que quiera (el enlace sirve 30 minutos; si venció, pide otro). Desde ahí la Central sigue
+sola: no hace falta el Paso 1 ni el Paso 2. Si no tiene ninguna o quiere buscar de nuevo, sigue con el Paso 1.
+
 ## Paso 1 · AXIE busca la oferta
 Sigue el método de AXIE (su propia skill): primero el **país** (sugiere Brasil; solo Brasil y Latinoamérica. Nunca
 ofrezcas USA ni Europa: si los pide, dile que aún no están disponibles y que próximamente posiblemente se incluirán), luego
